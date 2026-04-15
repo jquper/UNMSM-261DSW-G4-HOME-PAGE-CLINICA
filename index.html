@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínicas Privadas del Perú — Salud con Excelencia</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════
+     HEADER
+════════════════════════════════════════════ -->
+<header>
+    <div class="logo-section">
+        <div class="logo-icon">✚</div>
+        <div class="logo-text-group">
+            <span class="logo-text">Clínicas<span class="logo-dot-pe">Perú</span></span>
+            <span class="logo-sub">Privadas del Perú</span>
+        </div>
+    </div>
+    <nav>
+        <a href="#servicios">Servicios</a>
+        <a href="#medicos">Médicos</a>
+        <a href="#cita">Citas</a>
+        <a href="#noticias">Noticias</a>
+        <a href="#contacto">Contacto</a>
+        <a href="#cita" class="btn btn-primary">Solicitar Cita</a>
+    </nav>
+</header>
+
+<!-- ══════════════════════════════════════════
+     HERO (PORTADA)
+════════════════════════════════════════════ -->
+<section class="hero">
+    <div class="hero-content">
+        <div class="hero-badge">
+            <div class="hero-badge-dot"></div>
+            Atención disponible 24/7
+        </div>
+        <h1>Tu salud en <span>manos expertas</span> y con tecnología de vanguardia</h1>
+        <p>Ofrecemos atención médica integral con los más altos estándares de calidad. Contamos con especialistas certificados y equipos de diagnóstico de última generación para cuidar tu bienestar.</p>
+        <div class="hero-actions">
+            <a href="#cita" class="btn btn-white">📅 Agendar Cita</a>
+            <a href="#servicios" class="btn btn-ghost">Ver Servicios</a>
+        </div>
+    </div>
+    <div class="hero-stats">
+        <div class="stat-card">
+            <div class="stat-num">+25</div>
+            <div class="stat-label">Especialidades</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-num">+80</div>
+            <div class="stat-label">Médicos Especialistas</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-num">+50k</div>
+            <div class="stat-label">Pacientes Atendidos</div>
+        </div>
+    </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     SERVICIOS
+════════════════════════════════════════════ -->
+<section class="section" id="servicios">
+    <div class="section-header">
+        <div class="section-label"><span>Nuestros Servicios</span></div>
+        <h2>Especialidades médicas disponibles</h2>
+        <p class="section-sub">Atención especializada en todas las áreas de la salud para ti y tu familia.</p>
+    </div>
+    <div class="services-grid">
+        <div class="service-card">
+            <div class="card-icon">❤️</div>
+            <h3>Cardiología</h3>
+            <p>Diagnóstico y tratamiento de enfermedades del corazón con tecnología de última generación.</p>
+        </div>
+        <div class="service-card">
+            <div class="card-icon">🫁</div>
+            <h3>Neumología</h3>
+            <p>Atención de enfermedades respiratorias, pruebas de función pulmonar y tratamientos especializados.</p>
+        </div>
+        <div class="service-card">
+            <div class="card-icon">🦴</div>
+            <h3>Traumatología</h3>
+            <p>Cirugía ortopédica, rehabilitación y tratamiento de lesiones músculo-esqueléticas.</p>
+        </div>
+        <div class="service-card">
+            <div class="card-icon">🧠</div>
+            <h3>Neurología</h3>
+            <p>Evaluación y tratamiento de trastornos del sistema nervioso central y periférico.</p>
+        </div>
+        <div class="service-card">
+            <div class="card-icon">👁️</div>
+            <h3>Oftalmología</h3>
+            <p>Exámenes visuales, cirugía refractiva y tratamiento de enfermedades oculares.</p>
+        </div>
+        <div class="service-card">
+            <div class="card-icon">👶</div>
+            <h3>Pediatría</h3>
+            <p>Atención integral para niños desde el nacimiento hasta la adolescencia con calidez y experiencia.</p>
+        </div>
+        <div class="service-card">
+            <div class="card-icon">🔬</div>
+            <h3>Laboratorio Clínico</h3>
+            <p>Análisis clínicos con resultados rápidos y precisos. Atención en sede y a domicilio.</p>
+        </div>
+        <div class="service-card">
+            <div class="card-icon">🏥</div>
+            <h3>Emergencias 24h</h3>
+            <p>Atención de urgencias las 24 horas del día, los 365 días del año con equipos capacitados.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     SOLICITAR CITA
+════════════════════════════════════════════ -->
+<section class="section appointment-section" id="cita">
+    <div class="appointment-inner">
+        <div class="appointment-info">
+            <div class="section-label"><span>Reserva Online</span></div>
+            <h2>Agenda tu cita en minutos</h2>
+            <p>Sin esperas innecesarias. Completa el formulario y nuestro equipo confirmará tu cita por correo electrónico o llamada telefónica en menos de 2 horas.</p>
+        </div>
+        <div class="appointment-form">
+            <h3>📅 Solicitar Cita Médica</h3>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="nombre">Nombres y Apellidos</label>
+                    <input type="text" id="nombre" placeholder="Ej: Ana García López">
+                </div>
+                <div class="form-group">
+                    <label for="dni">DNI / Documento</label>
+                    <input type="text" id="dni" placeholder="00000000" maxlength="8">
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="telefono">Teléfono / Celular</label>
+                    <input type="tel" id="telefono" placeholder="9XX XXX XXX">
+                </div>
+                <div class="form-group">
+                    <label for="correo">Correo Electrónico</label>
+                    <input type="email" id="correo" placeholder="correo@ejemplo.com">
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="especialidad">Especialidad</label>
+                    <select id="especialidad">
+                        <option value="">— Seleccione —</option>
+                        <option>Cardiología</option>
+                        <option>Neumología</option>
+                        <option>Traumatología</option>
+                        <option>Neurología</option>
+                        <option>Oftalmología</option>
+                        <option>Pediatría</option>
+                        <option>Medicina General</option>
+                        <option>Emergencias</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="fecha">Fecha preferida</label>
+                    <input type="date" id="fecha">
+                </div>
+            </div>
+            <div class="form-actions">
+                <button class="btn btn-primary" onclick="solicitarCita()">Solicitar Cita →</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     MÉDICOS
+════════════════════════════════════════════ -->
+<section class="section doctors-section" id="medicos">
+    <div class="section-header">
+        <div class="section-label"><span>Nuestro Equipo</span></div>
+        <h2>Médicos especialistas certificados</h2>
+        <p class="section-sub">Profesionales con amplia trayectoria y certificaciones nacionales e internacionales.</p>
+    </div>
+    <div class="doctors-grid">
+        <div class="doctor-card">
+            <div class="doctor-avatar">👨‍⚕️<span class="doctor-badge">CMP 18234</span></div>
+            <div class="doctor-info">
+                <div class="doctor-specialty">Cardiología</div>
+                <h4>Dr. Carlos Mendoza Ríos</h4>
+                <p>Especialista en cardiología intervencionista. 18 años de experiencia. Universidad Cayetano Heredia.</p>
+            </div>
+        </div>
+        <div class="doctor-card">
+            <div class="doctor-avatar">👩‍⚕️<span class="doctor-badge">CMP 24561</span></div>
+            <div class="doctor-info">
+                <div class="doctor-specialty">Neurología</div>
+                <h4>Dra. Lucía Paredes Vega</h4>
+                <p>Neuróloga clínica especializada en epilepsia y cefaleas. Formación en España y EE.UU.</p>
+            </div>
+        </div>
+        <div class="doctor-card">
+            <div class="doctor-avatar">👨‍⚕️<span class="doctor-badge">CMP 31190</span></div>
+            <div class="doctor-info">
+                <div class="doctor-specialty">Traumatología</div>
+                <h4>Dr. José Quispe Huanca</h4>
+                <p>Cirujano ortopédico con subespecialidad en artroscopia de rodilla y hombro. UNMSM.</p>
+            </div>
+        </div>
+        <div class="doctor-card">
+            <div class="doctor-avatar">👩‍⚕️<span class="doctor-badge">CMP 19874</span></div>
+            <div class="doctor-info">
+                <div class="doctor-specialty">Pediatría</div>
+                <h4>Dra. Rosa Alvarado Torres</h4>
+                <p>Pediatra con especialización en neonatología. Más de 20 años cuidando la salud infantil.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     PROCESO EN 4 PASOS
+════════════════════════════════════════════ -->
+<section class="section process-section">
+    <div class="section-header" style="text-align: center;">
+        <div class="section-label" style="justify-content: center;"><span>¿Cómo funciona?</span></div>
+        <h2 style="border: none; text-align: center;">Tu atención en 4 simples pasos</h2>
+    </div>
+    <div class="progress-bar">
+        <div class="step active">
+            <div class="step-number">1</div>
+            <div class="step-label">Solicita tu Cita</div>
+            <div class="step-desc">Llena el formulario online o llámanos al (01) 600-1234</div>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step active">
+            <div class="step-number">2</div>
+            <div class="step-label">Confirmación</div>
+            <div class="step-desc">Recibirás confirmación por correo y SMS en menos de 2 horas</div>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step active">
+            <div class="step-number">3</div>
+            <div class="step-label">Atención Médica</div>
+            <div class="step-desc">Preséntate con tu DNI. Te esperamos con puntualidad</div>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step active">
+            <div class="step-number">4</div>
+            <div class="step-label">Seguimiento Online</div>
+            <div class="step-desc">Consulta tus resultados y próximas citas desde nuestro portal</div>
+        </div>
+    </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     NOTICIAS
+════════════════════════════════════════════ -->
+<section class="section news-section" id="noticias">
+    <div class="section-header">
+        <div class="section-label"><span>Noticias y Salud</span></div>
+        <h2>Artículos de bienestar y salud</h2>
+        <p class="section-sub">Información confiable de nuestros especialistas para cuidar tu salud.</p>
+    </div>
+    <div class="news-grid">
+        <div class="news-card">
+            <div class="news-img bg1">🫀</div>
+            <div class="news-body">
+                <span class="news-tag">Cardiología</span>
+                <h4>5 hábitos que cuidan tu corazón y reducen el riesgo cardiovascular</h4>
+                <p>Conoce las recomendaciones de nuestros cardiólogos para mantener una vida activa y saludable.</p>
+                <div class="news-meta"><span>Dr. Carlos Mendoza</span><span>10 Abr 2026</span></div>
+            </div>
+        </div>
+        <div class="news-card">
+            <div class="news-img bg2">🧘</div>
+            <div class="news-body">
+                <span class="news-tag">Bienestar</span>
+                <h4>La importancia de la salud mental en la recuperación post-operatoria</h4>
+                <p>El bienestar emocional es clave para una recuperación más rápida y efectiva tras una cirugía.</p>
+                <div class="news-meta"><span>Equipo Médico</span><span>05 Abr 2026</span></div>
+            </div>
+        </div>
+        <div class="news-card">
+            <div class="news-img bg3">👶</div>
+            <div class="news-body">
+                <span class="news-tag">Pediatría</span>
+                <h4>Calendario de vacunación 2026: lo que cada padre debe saber</h4>
+                <p>Actualización del esquema nacional de vacunación para niños menores de 5 años en el Perú.</p>
+                <div class="news-meta"><span>Dra. Rosa Alvarado</span><span>01 Abr 2026</span></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     CTA BANNER
+════════════════════════════════════════════ -->
+<div class="cta-banner">
+    <h2>¿Necesitas atención médica urgente?</h2>
+    <p>Nuestro servicio de emergencias está disponible las 24 horas, los 365 días del año.</p>
+    <div class="cta-actions">
+        <a href="tel:016001234" class="btn btn-white">📞 (01) 600-1234</a>
+        <a href="#cita" class="btn btn-ghost">Agendar Cita Online</a>
+    </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     CONTACTO
+════════════════════════════════════════════ -->
+<section class="section contact-section" id="contacto">
+    <div class="section-header">
+        <div class="section-label"><span>Contáctanos</span></div>
+        <h2>Estamos para atenderte</h2>
+        <p class="section-sub">Visítanos, llámanos o escríbenos. Nuestro equipo responderá a la brevedad.</p>
+    </div>
+    <div class="contact-grid">
+        <div>
+            <div class="contact-items">
+                <div class="contact-item">
+                    <div class="contact-icon">📍</div>
+                    <div>
+                        <strong>Sede Principal</strong>
+                        <span>Av. Javier Prado Este 4800, San Isidro, Lima — Perú</span>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">📞</div>
+                    <div>
+                        <strong>Central Telefónica</strong>
+                        <span>(01) 600-1234 / 0800-00-123 (gratuito)</span>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">✉️</div>
+                    <div>
+                        <strong>Correo Electrónico</strong>
+                        <span>atencion@clinicasperu.com.pe</span>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">🕐</div>
+                    <div>
+                        <strong>Horario de Atención</strong>
+                        <span>Lunes a Viernes: 7:00 am – 9:00 pm<br>Sábados: 8:00 am – 2:00 pm<br>Emergencias: 24/7</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div>
+            <div class="map-placeholder">
+                <div class="map-icon">🗺️</div>
+                <p>Av. Javier Prado Este 4800</p>
+                <p style="font-size:0.75rem;">San Isidro, Lima, Perú</p>
+                <a href="https://maps.google.com" target="_blank" class="btn btn-outline" style="margin-top: 10px; font-size: 0.8rem;">Ver en Google Maps</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════════ -->
+<footer class="main-footer">
+    <div class="footer-grid">
+        <div class="footer-brand">
+            <div class="footer-logo">
+                <div class="footer-logo-icon">✚</div>
+                <span class="footer-logo-text">Clínicas Privadas del Perú</span>
+            </div>
+            <p>Comprometidos con ofrecer atención médica de excelencia con calidez humana, tecnología avanzada y los más altos estándares internacionales de calidad.</p>
+        </div>
+        <div class="footer-col">
+            <h4>Servicios</h4>
+            <ul>
+                <li><a href="#">Cardiología</a></li>
+                <li><a href="#">Neurología</a></li>
+                <li><a href="#">Traumatología</a></li>
+                <li><a href="#">Pediatría</a></li>
+                <li><a href="#">Laboratorio</a></li>
+                <li><a href="#">Emergencias</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Pacientes</h4>
+            <ul>
+                <li><a href="#cita">Solicitar Cita</a></li>
+                <li><a href="#">Portal del Paciente</a></li>
+                <li><a href="#">Resultados Online</a></li>
+                <li><a href="#">Seguros y Convenios</a></li>
+                <li><a href="#">Admisión</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Institución</h4>
+            <ul>
+                <li><a href="#">Quiénes Somos</a></li>
+                <li><a href="#medicos">Nuestros Médicos</a></li>
+                <li><a href="#">Acreditaciones</a></li>
+                <li><a href="#noticias">Noticias</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 Clínicas Privadas del Perú S.A.C. — Todos los derechos reservados.</p>
+        <div class="footer-bottom-links">
+            <a href="#">Política de Privacidad</a>
+            <a href="#">Términos y Condiciones</a>
+            <a href="#">Libro de Reclamaciones</a>
+        </div>
+    </div>
+</footer>
+
+<!-- Botón flotante de WhatsApp -->
+<a href="https://wa.me/51936164464" target="_blank" class="whatsapp-fab" title="Chatea por WhatsApp">💬</a>
+
+<!-- ── SCRIPTS ── -->
+<script src="main.js"></script>
+
+</body>
+</html>
